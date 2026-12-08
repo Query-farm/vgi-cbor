@@ -29,7 +29,7 @@ vgi = { version = "0.53.2", default-features = false }
 vgi-rpc = { version = "0.33.1", default-features = false, features = ["macros"] }
 # Match the SDK's Arrow major; 59.3.2 is the latest release in that line.
 arrow = { version = "59.3.2", default-features = false, features = ["ipc"] }
-arrow-array = "59.3.2"
+arrow-array = "60.2.0"
 arrow-buffer = "59.3.2"
 arrow-schema = "59.3.2"
 arrow-select = "59.3.2"
